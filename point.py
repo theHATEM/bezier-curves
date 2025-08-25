@@ -21,4 +21,4 @@ class Point:
     self._y = -self._y + screen_height // 2
 
   def copy(self, ):
-    return Point(self._x, self._y)
+    return Point(self._x, self._y)  
